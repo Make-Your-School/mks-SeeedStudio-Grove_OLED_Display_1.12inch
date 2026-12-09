@@ -16,7 +16,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_OLED_Display_1.12inch_minimal.ino");
+    Serial.println("OLED_Bildschirm-minimal.ino");
 
     display.begin();
 }
