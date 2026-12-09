@@ -1,5 +1,6 @@
 // minimal Beispiel für das OLED Display.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_OLED_Display_1.12inch
 
 #include <U8g2lib.h>
 
