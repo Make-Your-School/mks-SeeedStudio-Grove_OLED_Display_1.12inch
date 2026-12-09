@@ -16,6 +16,8 @@ repo_part: "Grove_OLED_Display_1.12inch"
 product_url: "http://wiki.seeedstudio.com/Grove-OLED_Display_1.12inch/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_OLED_Display_1.12inch.git"
 embedded_example_file: "examples/OLED_Bildschirm-minimal/OLED_Bildschirm-minimal.ino"
+arduino_libraries:
+    - 'U8g2'
 status: 'active'
 difficulty: 'advanced'
 ---
